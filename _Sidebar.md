@@ -1,0 +1,1 @@
+## [**Home**](https://github.com/WhyNot180/Weekly-Journal/wiki)
