@@ -16,7 +16,7 @@
 * Non-system apps connect to the OS through its apps and interface, which is rerouted to the cpu before producing a possible hardware output
 * Internet connects to the CPU through hardware
 
-# Work Done
+# Activities
 ## Computer Components Presentations
 * Presentations on various computer components, such as the CPU, RAM, and OS
 * I presented input devices with @UserC2 and @KR_copy
