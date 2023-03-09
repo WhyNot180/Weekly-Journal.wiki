@@ -3,3 +3,4 @@
 * ### [**Week 2**](https://github.com/WhyNot180/Weekly-Journal/wiki/Week-2)
 * ### [**Week 3**](https://github.com/WhyNot180/Weekly-Journal/wiki/Week-3)
 * ### [**Week 4**](https://github.com/WhyNot180/Weekly-Journal/wiki/Week-4)
+* ### [**Week 5**](https://github.com/WhyNot180/Weekly-Journal/wiki/Week-5)
