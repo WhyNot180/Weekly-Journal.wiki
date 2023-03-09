@@ -8,6 +8,10 @@
      * Conflicts can arise if a branch tries to merge without the latest changes
      * Commits should be large in quantity with small changes in each in order to have better quality control
 * More info can be found on these [slides](https://docs.google.com/presentation/d/1bNOYBTjxkqe0qdHHowoGolIpmYcVHHvfiyN4AnbM2Xs/edit#slide=id.p)
+## Markdown
+* Essentially an advanced form of text files
+* Basic syntax can be found [here](https://www.markdownguide.org/basic-syntax/)
+* Advanced syntax can be found [here](https://www.markdownguide.org/extended-syntax/)
 ## Stack and Queue
 * Stack is iterated through with FILO (first in, last out)
 * Queue is opposite being FIFO (first in, first out)
