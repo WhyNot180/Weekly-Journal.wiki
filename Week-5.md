@@ -18,7 +18,7 @@
 # Activities
 ## Twisted Pong
 * Projects were presented
-* Needs to be improved for March 22nd, as it will be presented to the school
+* Needs to be improved for March 23rd, as it will be presented to the school
      * Physics syncing is unsatisfactory
      * Username needs to adjust with size
      * UI needs improvement
