@@ -17,3 +17,11 @@
 ## Twisted Pong
 * Projects were presented last week, however, the date was misinterpreted and many people did not show up
 * Projects were presented once again, this time with the ICS23 class as well
+
+## Word Guessing Game
+* Have to create a game based on hangman
+* Game has to be playable and fun for first graders
+* Will have opportunities to talk to first graders and ask questions
+* Can choose to work on Mr. Lam's game instead of creating your own
+* Aim for 1 PR per day
+* Due on April 9th
