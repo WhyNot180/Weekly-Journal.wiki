@@ -9,3 +9,4 @@
 * ### [**Week 8**](https://github.com/WhyNot180/Weekly-Journal/wiki/Week-8)
 * ### [**Week 9**](https://github.com/WhyNot180/Weekly-Journal/wiki/Week-9)
 * ### [**Week 10\11**](https://github.com/WhyNot180/Weekly-Journal/wiki/Week-10%5C11)
+* ### [**Week 12**](https://github.com/WhyNot180/Weekly-Journal/wiki/Week-12)
