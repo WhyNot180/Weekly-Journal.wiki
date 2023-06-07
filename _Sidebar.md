@@ -11,4 +11,4 @@
 * ### [**Week 10\11**](https://github.com/WhyNot180/Weekly-Journal/wiki/Week-10%5C11)
 * ### [**Week 12**](https://github.com/WhyNot180/Weekly-Journal/wiki/Week-12)
 * ### [**Week 13/14**](https://github.com/WhyNot180/Weekly-Journal/wiki/Week-13%5C14)
-* ### [**Week 15/16**](https://github.com/WhyNot180/Weekly-Journal/wiki/Week-14)
+* ### [**Week 15/16**](https://github.com/WhyNot180/Weekly-Journal/wiki/Week-15%5C16)
