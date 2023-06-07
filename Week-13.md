@@ -10,6 +10,7 @@
      * SQLite
 
 # Activities
+## Intro To Databases
 * We must create a relational database in PostgreSQL
      * It must have queries that utilize:
           * Filtering
