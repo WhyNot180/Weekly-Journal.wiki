@@ -8,3 +8,20 @@
      * MariaDB
      * PostgreSQL
      * SQLite
+
+# Activities
+* We must create a relational database in PostgreSQL
+     * It must have queries that utilize:
+          * Filtering
+          * Sorting
+          * Aggregation and Grouping
+          * Joins
+          * Bonus points for using views, indexing, and functions
+* My primary idea is for it to be based off of TF2 Match data, which includes:
+     * Kills
+     * Username
+     * Day
+     * Match
+     * Rounds
+     * Loadout
+     * etc.
