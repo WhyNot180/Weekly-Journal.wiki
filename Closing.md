@@ -1,8 +1,8 @@
-#Overview
+# Overview
 Overall, this year of computer science has been fantastic. I managed to learn to use OOP properly, which I was only half-using properly before, I learned about and used databases which I had never even thought about using before, I created a game which I actually might end up enjoying if I go on to improve it, I learned about making proper git commits and PR's (making sure they aren't too big or complex), and had lots of fun creating algorithms. Not only that, but I created something that might actually make my life easier, well atleast for organizing my D&D sessions. I even ended up winning the FRC world championship with my friends! I think this has been my most fun year so far, and I want to make sure it only gets better from here.
 
-#Next Up
+# Next Up
 My future plans are, of course, to go into university for computer science; however, there's still some time before that, so there are a couple other things I want to do. First, I'd like to help out my robotics team, and maybe even more teams, by continuing to work on my Pi Pico apriltags project, so that I might make the ever so expensive CV options just a little bit cheaper and customizable. Secondly, I want to continue learning different languages and frameworks to improve on my skills. Additionally, I would also like to explore deeper into CS concepts, particularly more into algorithms since I enjoy them quite a bit.
 
-#Thank You
+# Thank You
 Finally, I would like to thank everyone for a wonderful year: My CS teacher, @l2lam, for teaching me all these concepts and pushing me to do my best; my FRC team, @FRC2609, for giving me fun experiences (and challenges lol); my friends, particularly @UserC2 and @SAOfan, for supporting me and helping me out in whatever ridiculous project we were dragged into; and I would also like to thank you, the reader, for taking a look at this small journal.Whoever you, the reader, may be, I wish you luck in your future endeavors, but most of all, I hope you have fun in the end. Thank you for reading, I look forward to seeing everyone again!
